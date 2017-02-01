@@ -20,10 +20,18 @@
 
 #Running Eddiebot
 1. Now from the catkin work space, you should be able to launch Eddiebot. 
-  * Execute: 
+  * Again, ensure your catkin workspace is setup and the ROS_PACKAGE_PATH is configured as above
+  * From the catkin_ws, execute: `roslaunch eddiebot_bringup minimal.launch`
 
 #Controlling Eddiebot via Joystick
 If you have the full set of hardware, including a XBox controller as well as the Microsoft XBox receiver installed and plugged in, you can start by launching the Eddiebot services and controlling the robot via XBox controller.
 1. An additional set of git libraries are required
    * Change directories into the catkin source `cd ~/catkin_ws/src`
    * Clone the git repository `git clone https://github.com/robotictang/eddiebot_teleop.git`
+   * Got a bit confused on install, but I believe to install you will execute the following:
+   * Make `rosmake eddiebot_teleop'
+   * Run in catkin directory `catkin_make`
+2. Execute the following command to control via XBox controller: `roslaunch eddiebot_teleop ps3_teleop.launch'
+   * One thing I noticed is the xbox controller light remains blinking even though its connected and you can control eddie
+   * Make sure you also have the eddie node running but having a separate command window running (again same parameters configured for ROS_PACKAGE_PATH) and execute the minimal.launch command above.
+
