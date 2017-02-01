@@ -5,7 +5,7 @@
 4. Ensure that the ROS_PACKAGE_PATH includes: /home/USERNAME/catkin_ws/src/:/opt/ros/groovy/share/:/opt/ros/groovy/stacks/
 5. If you need to modify the path: `export ROS_PACKAGE_PATH=/home/USERNAME/catkin_ws/src/:/opt/ros/groovy/share/:/opt/ros/groovy/stacks/`
 6. Ensure dependencies are installed 
-** rosmake kdl
+* rosmake kdl
 ** app_manager
 ** git clone https://github.com/pr2/app_manager.git
 sudo easy_install app_manager
