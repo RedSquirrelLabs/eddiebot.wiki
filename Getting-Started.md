@@ -1,5 +1,5 @@
-==Installation==
-1. First get a catkin work space setup: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+#Installation
+1.  First get a catkin work space setup: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 2. Change into source directory: cd ~/catkin_ws/src
 3. Clone the git repo: git clone http://git repo
 4. Ensure that the ROS_PACKAGE_PATH includes: /home/USERNAME/catkin_ws/src/:/opt/ros/groovy/share/:/opt/ros/groovy/stacks/
