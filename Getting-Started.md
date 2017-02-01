@@ -6,7 +6,7 @@
 5. If you need to modify the path: `export ROS_PACKAGE_PATH=/home/USERNAME/catkin_ws/src/:/opt/ros/groovy/share/:/opt/ros/groovy/stacks/`
 6. Install dependencies: 
    * Install KDL `rosdep install kdl`
-   * Make KDL 'rosmake kdl'
+   * Make KDL `rosmake kdl`
    * Change into source directory `cd ~/catkin_ws/src`
    * Clone App Manager `git clone https://github.com/pr2/app_manager.git`
    * Install App Manager `sudo easy_install app_manager`
