@@ -13,7 +13,8 @@
    * Install Joystick Drivers `sudo apt-get install ros-groovy-joystick-drivers`
    * Install Openni Camera `sudo apt-get install ros-groovy-openni-camera`
    * Install Openni Camera Launch `sudo apt-get install ros-groovy-openni-launch`
-   * Complete Eddibot Install `rosdep install eddiebot`ou 
+   * Eddibot Dependencies Install `rosdep install eddiebot`
+   * Eddiebot Install 'rosmake eddiebot'
 7. At this point, you should plug in the Eddiebot USBs into your machine if you have yet to do so. Plugging in the main board will result in the board showing as /dev/ttyUSB. 
    * Ensure the permissions on the device are modified `sudo chmod 666 /dev/ttyUSB0`
 
