@@ -1,1 +1,3 @@
-Welcome to the eddiebot wiki!
+Welcome to the Eddiebot Wiki!
+
+Thanks so much to the hardwork of @robotictang! I've included some notes here in the 'Getting Started' page to help those trying to get their Eddiebot working on ROS Groovy
