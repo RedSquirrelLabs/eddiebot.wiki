@@ -18,6 +18,11 @@
    * Ensure the permissions on the device are modified `sudo chmod 666 /dev/ttyUSB0`
 
 #Running Eddiebot
-1. Now from the catkin work space, you should be able to launch Eddiebot. If you have the full set of hardware, including a XBox controller as well as the Microsoft XBox receiver installed and plugged in, you can start by launching the Eddiebot services and controlling the robot via XBox controller. This is achieved by running the following commands:
-   *
-   *
+1. Now from the catkin work space, you should be able to launch Eddiebot. 
+  * Execute: 
+
+#Controlling Eddiebot via Joystick
+If you have the full set of hardware, including a XBox controller as well as the Microsoft XBox receiver installed and plugged in, you can start by launching the Eddiebot services and controlling the robot via XBox controller.
+1. An additional set of git libraries are required
+   * Change directories into the catkin source `cd ~/catkin_ws/src`
+   * Clone the git repository `git clone https://github.com/robotictang/eddiebot_teleop.git`
