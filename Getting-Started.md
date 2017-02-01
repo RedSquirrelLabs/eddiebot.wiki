@@ -35,3 +35,8 @@ If you have the full set of hardware, including a XBox controller as well as the
    * One thing I noticed is the xbox controller light remains blinking even though its connected and you can control eddie
    * Make sure you also have the eddie node running but having a separate command window running (again same parameters configured for ROS_PACKAGE_PATH) and execute the minimal.launch command above.
 
+#Getting Kinect Operational
+1. Install Git Rep: `git clone https://github.com/ros-perception/pointcloud_to_laserscan.git'
+2. Run `rosmake pointcloud_to_laserscan`
+3. Install Openni package: sudo apt-get install ros-fuerte-openni-camera ros-fuerte-openni-launch
+
