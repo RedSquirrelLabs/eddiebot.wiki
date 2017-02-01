@@ -1,7 +1,7 @@
 #Installation
-1. First get a catkin work space setup: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
-2. Change into source directory: cd ~/catkin_ws/src
-3. Clone the git repo: git clone http://git repo
+1. Setup a catkin work space setup. Following this [tutorial](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
+2. Change into source directory `cd ~/catkin_ws/src`
+3. Clone the git repo: `git clone http://git repo`
 4. Ensure that the ROS_PACKAGE_PATH includes: /home/USERNAME/catkin_ws/src/:/opt/ros/groovy/share/:/opt/ros/groovy/stacks/
 5. Execute: rosmake eddiebot
 6. 1. kd 1.rosdep install kdl
